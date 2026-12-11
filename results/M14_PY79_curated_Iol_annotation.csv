@@ -1,0 +1,13 @@
+gene_symbol,locus_tag,functional_role_reference,genbank_product,protein_id,validation_status
+iolB,U712_20105,5-deoxy-glucuronate isomerase,5-deoxy-glucuronate isomerase,AHA79948.1,locus_tag_matched
+iolC,U712_20100,5-dehydro-2-deoxygluconokinase,5-dehydro-2-deoxygluconokinase,AHA79947.1,locus_tag_matched
+iolD,U712_20095,Trihydroxycyclohexane-dione hydrolase,"3D-(3,5/4)-trihydroxycyclohexane-1,2-dione hydrolase",AHA79946.1,locus_tag_matched
+iolE,U712_20090,Inosose dehydratase,Inosose dehydratase,AHA79945.1,locus_tag_matched
+iolF,U712_20085,Minor myo-inositol transporter,Minor myo-inositol transporter iolF,AHA79944.1,locus_tag_matched
+iolG,U712_20080,Myo-inositol 2-dehydrogenase,Inositol 2-dehydrogenase/D-chiro-inositol 3-dehydrogenase,AHA79943.1,locus_tag_matched
+iolH,U712_20075,Putative sugar-phosphate epimerase,Protein iolH,AHA79942.1,locus_tag_matched
+iolI,U712_20070,Inosose isomerase,Inosose isomerase,AHA79941.1,locus_tag_matched
+iolJ,U712_20065,6-phospho-5-dehydro-2-deoxy-D-gluconate aldolase,6-phospho-5-dehydro-2-deoxy-D-gluconate aldolase,AHA79940.1,locus_tag_matched
+iolR,U712_20115,IolR transcriptional regulator,HTH-type transcriptional regulator iolR,AHA79950.1,locus_tag_matched
+iolS,U712_20120,IolS protein,Protein IolS,AHA79951.1,locus_tag_matched
+iolT,U712_03130,Major myo-inositol transporter,Major myo-inositol transporter iolT,AHA76576.1,locus_tag_matched

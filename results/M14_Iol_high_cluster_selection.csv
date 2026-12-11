@@ -1,0 +1,5 @@
+resolution,n_clusters,selected_cluster,selected_cluster_size,mean_core_Iol_score
+0.2,63,4,761,2.1374804973602295
+0.3,74,6,765,2.128918409347534
+0.5,87,6,763,2.1330955028533936
+0.7,96,6,764,2.133641481399536

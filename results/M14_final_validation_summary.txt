@@ -1,0 +1,37 @@
+M14 FINAL VALIDATION ANALYSIS
+============================
+
+Cells analyzed: 24702
+Genes in normalized matrix: 3769
+Original Leiden clusters: 87
+Original cluster 6 cells: 763
+Matched Iol genes: 14
+
+Leiden resolution sensitivity:
+ resolution  n_clusters  smallest_cluster  largest_cluster  ARI_vs_original highest_Iol_cluster  highest_Iol_cluster_cells  highest_Iol_score
+        0.2          63                 5             9237         0.474412                   4                        761           2.137481
+        0.3          74                 5             7929         0.719012                   6                        765           2.128918
+        0.5          87                 5             6843         1.000000                   6                        763           2.133096
+        0.7          96                 5             6217         0.784582                   6                        764           2.133641
+
+Cluster 6 representation by OD:
+   OD  total_cells  cluster6_cells  cluster6_percent_within_OD
+OD0.4         5146               7                    0.136028
+OD1.0         5116              11                    0.215012
+OD1.7         4571             132                    2.887771
+OD2.0         4116             288                    6.997085
+OD2.7         3225             275                    8.527132
+OD3.2         2528              50                    1.977848
+
+Important interpretation notes:
+- Expression values are descriptive normalized log1p values.
+- Percentage expressing means percentage of cells with value > 0.
+- Cluster numbers can change across Leiden resolutions.
+- The highest-Iol cluster is not necessarily cluster 6.
+- A single M14 sample does not provide biological replication.
+- Cell-level marker p-values may be affected by pseudoreplication.
+- GenBank product matches support annotation, not pathway activity.
+- AcoA/B/C/L and MmsA are not assigned to locus tags
+  without direct supporting evidence.
+- OD groups are treated as supplied annotations, not
+  automatically as definitive growth phases.

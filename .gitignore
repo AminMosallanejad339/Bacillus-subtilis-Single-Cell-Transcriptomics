@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+.conda/
+
+# Large data and intermediate objects
+*.h5ad
+*.h5
+*.loom
+*.tar
+*.gz
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Local paths and inventories
+file_inventory.txt

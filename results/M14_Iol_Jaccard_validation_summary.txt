@@ -1,0 +1,28 @@
+M14 IOL-HIGH POPULATION JACCARD VALIDATION
+==========================================
+
+Selected Iol-high clusters:
+ resolution  n_clusters selected_cluster  selected_cluster_size  mean_core_Iol_score
+        0.2          63                4                    761             2.137480
+        0.3          74                6                    765             2.128918
+        0.5          87                6                    763             2.133096
+        0.7          96                6                    764             2.133641
+
+Jaccard comparisons against resolution 0.5:
+ baseline_resolution  comparison_resolution  baseline_cells  comparison_cells  shared_cells  union_cells  jaccard_similarity  baseline_recovery_percent  comparison_overlap_percent
+                 0.5                    0.2             763               761           760          764            0.994764                  99.606815                   99.868594
+                 0.5                    0.3             763               765           762          766            0.994778                  99.868938                   99.607843
+                 0.5                    0.5             763               763           763          763            1.000000                 100.000000                  100.000000
+                 0.5                    0.7             763               764           763          764            0.998691                 100.000000                   99.869110
+
+Mean non-baseline Jaccard: 0.9961
+Minimum non-baseline Jaccard: 0.9948
+Maximum non-baseline Jaccard: 0.9987
+
+Interpretation:
+- Jaccard measures overlap between selected cell populations.
+- It is distinct from ARI, which compares complete partitions.
+- A high Jaccard indicates that similar cells remain grouped.
+- Similar cluster sizes alone do not prove cell identity overlap.
+- Results depend on the selected Iol genes and cluster selection rule.
+- This is computational robustness evidence, not biological replication.

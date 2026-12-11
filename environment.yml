@@ -1,0 +1,21 @@
+name: karimoon
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - scanpy
+  - anndata
+  - pandas
+  - numpy
+  - scipy
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - leidenalg
+  - python-igraph
+  - gseapy
+  - statsmodels
+  - scikit-bio
+  - jupyterlab
+  - ipykernel

@@ -1,0 +1,101 @@
+pathway_id,pathway_name,overlap_count,marker_count,pathway_background_count,background_count,pvalue,gene_ratio,overlap_genes,p_adj_BH,name_source
+path:bsp00562,Inositol phosphate metabolism - Bacillus subtilis PY79,8,63,11,1808,2.1101146202104922e-10,0.1269841269841269,iolB;iolC;iolD;iolE;iolG;iolI;iolJ;yisS,2.1101146202104925e-08,organism_specific
+path:bsp01120,Microbial metabolism in diverse environments - Bacillus subtilis PY79,11,63,32,1808,2.750048362588321e-09,0.1746031746031746,dhaS;glcD;iolB;iolC;iolD;iolE;iolG;iolI;iolJ;yfmT;yisS,1.3750241812941606e-07,organism_specific
+path:bsp01100,Metabolic pathways - Bacillus subtilis PY79,13,63,87,1808,4.420723529181096e-06,0.2063492063492063,dhaS;glcD;iolB;iolC;iolD;iolE;iolG;iolI;iolJ;metC;yfmT;yisK;yisS,0.0001473574509727,organism_specific
+path:bsp01501,beta-Lactam resistance - Bacillus subtilis PY79,2,63,4,1808,0.0068544018275229,0.0317460317460317,oppA;oppB,0.1713600456880744,organism_specific
+path:bsp00620,Pyruvate metabolism - Bacillus subtilis PY79,2,63,7,1808,0.02241757505642,0.0317460317460317,dhaS;yisK,0.4150807837507563,organism_specific
+path:bsp02030,Bacterial chemotaxis - Bacillus subtilis PY79,2,63,8,1808,0.0292254796004825,0.0317460317460317,mcpB;mcpC,0.4150807837507563,organism_specific
+path:bsp00450,Selenocompound metabolism - Bacillus subtilis PY79,1,63,1,1808,0.0348451327433628,0.0158730158730158,metC,0.4150807837507563,organism_specific
+path:bsp00627,Aminobenzoate degradation - Bacillus subtilis PY79,1,63,1,1808,0.0348451327433628,0.0158730158730158,yfmT,0.4150807837507563,organism_specific
+path:bsp01110,Biosynthesis of secondary metabolites - Bacillus subtilis PY79,4,63,37,1808,0.037357270537568,0.0634920634920634,dhaS;glcD;iolG;metC,0.4150807837507563,organism_specific
+path:bsp02024,Quorum sensing - Bacillus subtilis PY79,2,63,10,1808,0.044911923754987,0.0317460317460317,oppA;oppB,0.4491192375498701,organism_specific
+path:bsp00330,Arginine and proline metabolism - Bacillus subtilis PY79,1,63,2,1808,0.0684946936936495,0.0158730158730158,dhaS,0.5268822591819199,organism_specific
+path:bsp00410,beta-Alanine metabolism - Bacillus subtilis PY79,1,63,2,1808,0.0684946936936495,0.0158730158730158,dhaS,0.5268822591819199,organism_specific
+path:bsp00770,Pantothenate and CoA biosynthesis - Bacillus subtilis PY79,1,63,2,1808,0.0684946936936495,0.0158730158730158,dhaS,0.5268822591819199,organism_specific
+path:bsp02010,ABC transporters - Bacillus subtilis PY79,4,63,47,1808,0.0780429663691358,0.0634920634920634,dppE;metI;oppA;oppB,0.5574497597795418,organism_specific
+path:bsp00071,Fatty acid degradation - Bacillus subtilis PY79,1,63,3,1808,0.100989064843871,0.0158730158730158,dhaS,0.5610503602437282,organism_specific
+path:bsp00310,Lysine degradation - Bacillus subtilis PY79,1,63,3,1808,0.100989064843871,0.0158730158730158,dhaS,0.5610503602437282,organism_specific
+path:bsp00380,Tryptophan metabolism - Bacillus subtilis PY79,1,63,3,1808,0.100989064843871,0.0158730158730158,dhaS,0.5610503602437282,organism_specific
+path:bsp00625,Chloroalkane and chloroalkene degradation - Bacillus subtilis PY79,1,63,3,1808,0.100989064843871,0.0158730158730158,dhaS,0.5610503602437282,organism_specific
+path:bsp00280,"Valine, leucine and isoleucine degradation - Bacillus subtilis PY79",1,63,4,1808,0.1323672858493205,0.0158730158730158,dhaS,0.601669481133275,organism_specific
+path:bsp00340,Histidine metabolism - Bacillus subtilis PY79,1,63,4,1808,0.1323672858493205,0.0158730158730158,dhaS,0.601669481133275,organism_specific
+path:bsp00521,Streptomycin biosynthesis - Bacillus subtilis PY79,1,63,4,1808,0.1323672858493205,0.0158730158730158,iolG,0.601669481133275,organism_specific
+path:bsp00561,Glycerolipid metabolism - Bacillus subtilis PY79,1,63,4,1808,0.1323672858493205,0.0158730158730158,dhaS,0.601669481133275,organism_specific
+path:bsp00010,Glycolysis / Gluconeogenesis - Bacillus subtilis PY79,1,63,5,1808,0.1626670979288619,0.0158730158730158,dhaS,0.6506683917154477,organism_specific
+path:bsp00053,Ascorbate and aldarate metabolism - Bacillus subtilis PY79,1,63,5,1808,0.1626670979288619,0.0158730158730158,dhaS,0.6506683917154477,organism_specific
+path:bsp00270,Cysteine and methionine metabolism - Bacillus subtilis PY79,1,63,5,1808,0.1626670979288619,0.0158730158730158,metC,0.6506683917154477,organism_specific
+path:bsp00630,Glyoxylate and dicarboxylate metabolism - Bacillus subtilis PY79,1,63,6,1808,0.1919249863539766,0.0158730158730158,glcD,0.7381730244383716,organism_specific
+path:bsp01230,Biosynthesis of amino acids - Bacillus subtilis PY79,1,63,8,1808,0.2474548989944866,0.0158730158730158,metC,0.916499625905506,organism_specific
+path:bsp02020,Two-component system - Bacillus subtilis PY79,3,63,51,1808,0.2611325797976471,0.0476190476190476,mcpB;mcpC;phoP,0.932616356420168,organism_specific
+path:bsp01240,Biosynthesis of cofactors - Bacillus subtilis PY79,1,63,17,1808,0.454289503520622,0.0158730158730158,dhaS,1.0,organism_specific
+path:bsp00030,Pentose phosphate pathway - Bacillus subtilis PY79,0,63,1,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00040,Pentose and glucuronate interconversions - Bacillus subtilis PY79,0,63,6,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00051,Fructose and mannose metabolism - Bacillus subtilis PY79,0,63,5,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00052,Galactose metabolism - Bacillus subtilis PY79,0,63,2,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00061,Fatty acid biosynthesis - Bacillus subtilis PY79,0,63,2,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00130,Ubiquinone and other terpenoid-quinone biosynthesis - Bacillus subtilis PY79,0,63,2,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00190,Oxidative phosphorylation - Bacillus subtilis PY79,0,63,3,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00220,Arginine biosynthesis - Bacillus subtilis PY79,0,63,1,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00230,Purine metabolism - Bacillus subtilis PY79,0,63,4,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00240,Pyrimidine metabolism - Bacillus subtilis PY79,0,63,3,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00250,"Alanine, aspartate and glutamate metabolism - Bacillus subtilis PY79",0,63,1,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00260,"Glycine, serine and threonine metabolism - Bacillus subtilis PY79",0,63,2,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00261,Monobactam biosynthesis - Bacillus subtilis PY79,0,63,1,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00300,Lysine biosynthesis - Bacillus subtilis PY79,0,63,1,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00350,Tyrosine metabolism - Bacillus subtilis PY79,0,63,1,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00361,Chlorocyclohexane and chlorobenzene degradation - Bacillus subtilis PY79,0,63,1,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00362,Benzoate degradation - Bacillus subtilis PY79,0,63,2,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00430,Taurine and hypotaurine metabolism - Bacillus subtilis PY79,0,63,1,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00460,Cyanoamino acid metabolism - Bacillus subtilis PY79,0,63,1,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00480,Glutathione metabolism - Bacillus subtilis PY79,0,63,2,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00500,Starch and sucrose metabolism - Bacillus subtilis PY79,0,63,8,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00520,Amino sugar and nucleotide sugar metabolism - Bacillus subtilis PY79,0,63,12,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00523,Polyketide sugar unit biosynthesis - Bacillus subtilis PY79,0,63,2,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00525,Acarbose and validamycin biosynthesis - Bacillus subtilis PY79,0,63,2,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00541,Biosynthesis of various nucleotide sugars - Bacillus subtilis PY79,0,63,6,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00550,Peptidoglycan biosynthesis - Bacillus subtilis PY79,0,63,5,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00552,Teichoic acid biosynthesis - Bacillus subtilis PY79,0,63,6,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00564,Glycerophospholipid metabolism - Bacillus subtilis PY79,0,63,5,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00622,Xylene degradation - Bacillus subtilis PY79,0,63,1,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00640,Propanoate metabolism - Bacillus subtilis PY79,0,63,1,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00650,Butanoate metabolism - Bacillus subtilis PY79,0,63,2,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00670,One carbon pool by folate - Bacillus subtilis PY79,0,63,2,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00680,Methane metabolism - Bacillus subtilis PY79,0,63,4,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00710,Carbon fixation by Calvin cycle - Bacillus subtilis PY79,0,63,1,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00720,Other carbon fixation pathways - Bacillus subtilis PY79,0,63,2,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00730,Thiamine metabolism - Bacillus subtilis PY79,0,63,1,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00740,Riboflavin metabolism - Bacillus subtilis PY79,0,63,1,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00750,Vitamin B6 metabolism - Bacillus subtilis PY79,0,63,2,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00780,Biotin metabolism - Bacillus subtilis PY79,0,63,2,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00860,Porphyrin metabolism - Bacillus subtilis PY79,0,63,1,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00900,Terpenoid backbone biosynthesis - Bacillus subtilis PY79,0,63,1,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00906,Carotenoid biosynthesis - Bacillus subtilis PY79,0,63,1,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00910,Nitrogen metabolism - Bacillus subtilis PY79,0,63,1,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00920,Sulfur metabolism - Bacillus subtilis PY79,0,63,2,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00966,Glucosinolate metabolism - Bacillus subtilis PY79,0,63,1,1808,1.0,0.0,,1.0,organism_specific
+path:bsp00998,Biosynthesis of various antibiotics - Bacillus subtilis PY79,0,63,2,1808,1.0,0.0,,1.0,organism_specific
+path:bsp01053,Biosynthesis of siderophore group nonribosomal peptides - Bacillus subtilis PY79,0,63,1,1808,1.0,0.0,,1.0,organism_specific
+path:bsp01200,Carbon metabolism - Bacillus subtilis PY79,0,63,7,1808,1.0,0.0,,1.0,organism_specific
+path:bsp01210,2-Oxocarboxylic acid metabolism - Bacillus subtilis PY79,0,63,1,1808,1.0,0.0,,1.0,organism_specific
+path:bsp01212,Fatty acid metabolism - Bacillus subtilis PY79,0,63,3,1808,1.0,0.0,,1.0,organism_specific
+path:bsp01220,Degradation of aromatic compounds - Bacillus subtilis PY79,0,63,2,1808,1.0,0.0,,1.0,organism_specific
+path:bsp01232,Nucleotide metabolism - Bacillus subtilis PY79,0,63,3,1808,1.0,0.0,,1.0,organism_specific
+path:bsp01250,Biosynthesis of nucleotide sugars - Bacillus subtilis PY79,0,63,11,1808,1.0,0.0,,1.0,organism_specific
+path:bsp01502,Vancomycin resistance - Bacillus subtilis PY79,0,63,1,1808,1.0,0.0,,1.0,organism_specific
+path:bsp01503,Cationic antimicrobial peptide (CAMP) resistance - Bacillus subtilis PY79,0,63,3,1808,1.0,0.0,,1.0,organism_specific
+path:bsp02040,Flagellar assembly - Bacillus subtilis PY79,0,63,14,1808,1.0,0.0,,1.0,organism_specific
+path:bsp02060,Phosphotransferase system (PTS) - Bacillus subtilis PY79,0,63,4,1808,1.0,0.0,,1.0,organism_specific
+path:bsp03018,RNA degradation - Bacillus subtilis PY79,0,63,2,1808,1.0,0.0,,1.0,organism_specific
+path:bsp03030,DNA replication - Bacillus subtilis PY79,0,63,2,1808,1.0,0.0,,1.0,organism_specific
+path:bsp03060,Protein export - Bacillus subtilis PY79,0,63,5,1808,1.0,0.0,,1.0,organism_specific
+path:bsp03070,Bacterial secretion system - Bacillus subtilis PY79,0,63,5,1808,1.0,0.0,,1.0,organism_specific
+path:bsp03410,Base excision repair - Bacillus subtilis PY79,0,63,2,1808,1.0,0.0,,1.0,organism_specific
+path:bsp03420,Nucleotide excision repair - Bacillus subtilis PY79,0,63,2,1808,1.0,0.0,,1.0,organism_specific
+path:bsp03430,Mismatch repair - Bacillus subtilis PY79,0,63,6,1808,1.0,0.0,,1.0,organism_specific
+path:bsp03440,Homologous recombination - Bacillus subtilis PY79,0,63,15,1808,1.0,0.0,,1.0,organism_specific
+path:bsp03450,Non-homologous end-joining - Bacillus subtilis PY79,0,63,2,1808,1.0,0.0,,1.0,organism_specific
+path:bsp04122,Sulfur relay system - Bacillus subtilis PY79,0,63,2,1808,1.0,0.0,,1.0,organism_specific
+path:bsp04141,Protein processing in endoplasmic reticulum - Bacillus subtilis PY79,0,63,2,1808,1.0,0.0,,1.0,organism_specific
+path:bsp04156,Integrated stress response (ISR) signaling pathway - Bacillus subtilis PY79,0,63,1,1808,1.0,0.0,,1.0,organism_specific
+path:bsp04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Bacillus subtilis PY79,0,63,1,1808,1.0,0.0,,1.0,organism_specific
+path:bsp04981,Folate transport and metabolism - Bacillus subtilis PY79,0,63,1,1808,1.0,0.0,,1.0,organism_specific
