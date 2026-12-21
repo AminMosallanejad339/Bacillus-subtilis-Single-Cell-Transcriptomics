@@ -1,5 +1,8 @@
 # Single-Cell Transcriptomic Analysis of *Bacillus subtilis*
 
+[![DOI](https://zenodo.org/badge/github/1492557451.svg)](https://doi.org/10.5281/zenodo.25483629)
+
+
 ### Identification of a Myo-Inositol Catabolism-Associated Subpopulation
 
 <p align="center">   <img src="figures/M14_UMAP_leiden.png" width="850" alt="UMAP visualization of Leiden clusters in Bacillus subtilis M14"> </p>
