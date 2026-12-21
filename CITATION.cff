@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata in this file."
+title: "Single-Cell Transcriptomic Analysis of Bacillus subtilis: Identification of a Myo-Inositol Catabolism-Associated Subpopulation"
+authors:
+  - family-names: Mosallanejad
+    given-names: Amin
+repository-code: "https://github.com/AminMosallanejad339/Bacillus-subtilis-Single-Cell-Transcriptomics"
+license: MIT
