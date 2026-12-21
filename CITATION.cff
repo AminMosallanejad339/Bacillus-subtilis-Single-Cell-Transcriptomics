@@ -5,4 +5,11 @@ authors:
   - family-names: Mosallanejad
     given-names: Amin
 repository-code: "https://github.com/AminMosallanejad339/Bacillus-subtilis-Single-Cell-Transcriptomics"
+abstract: "Exploratory single-cell transcriptomic analysis of Bacillus subtilis PY79 sample M14 (GEO: GSE151940), identifying a transcriptional subpopulation associated with myo-inositol catabolism. The analysis uses Scanpy, clustering, marker-gene analysis, genome-informed annotation, and pathway enrichment. Findings are computational and require independent biological and experimental validation."
+keywords:
+  - Bacillus subtilis
+  - single-cell transcriptomics
+  - Scanpy
+  - myo-inositol catabolism
+  - bacterial bioinformatics
 license: MIT
